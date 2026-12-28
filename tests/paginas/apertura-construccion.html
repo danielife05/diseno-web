@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huerta Tres Semillas — apertura de construcción</title>
+<meta name="description" content="Página inventada para probar la apertura.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232c4a26'/%3E%3C/svg%3E">
+<meta property="og:title" content="Huerta Tres Semillas — apertura de construcción">
+<meta property="og:description" content="Página inventada para probar la apertura.">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232c4a26'/%3E%3C/svg%3E">
+<script>
+// Apertura de construcción: el dibujo crece, después se lee.
+(() => {
+  const h = document.documentElement; h.classList.add('js');
+  window.__LISTO__ = null;
+  let t0 = 0, hecho = false;
+  const acabar = () => { h.classList.add('listo'); };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { h.classList.add('intro', 'listo'); window.__LISTO__ = { t0: performance.now() }; return; }
+  const arrancar = () => {
+    if (h.classList.contains('intro')) return;
+    t0 = performance.now(); window.__LISTO__ = { t0 }; h.classList.add('intro');
+    requestAnimationFrame(() => Promise.all(document.getAnimations().map((a) => a.finished)).then(acabar, acabar));
+  };
+  const saltar = () => {
+    if (hecho) return; hecho = true;
+    arrancar(); document.getAnimations().forEach((a) => a.finish()); acabar();
+  };
+  for (const tipo of ['keydown', 'pointerdown', 'wheel', 'touchstart', 'scroll']) addEventListener(tipo, saltar, { passive: true });
+  // Arranca cuando la imagen está lista; nunca espera más de 700 ms desde que se abre la página.
+  setTimeout(arrancar, Math.max(0, 700 - performance.now()));
+  addEventListener('DOMContentLoaded', () => {
+    const i = document.querySelector('.dibujo');
+    (i.getAttribute('src') ? i.decode() : Promise.resolve()).then(arrancar, arrancar);
+  });
+})();
+</script>
+<style>
+*{box-sizing:border-box} html{background:#f6f3ea} body{margin:0;font:18px/1.5 system-ui,sans-serif;background:#f6f3ea;color:#1f2a1b}
+.isla{display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+.isla a{display:inline-block;min-height:44px;padding:10px 8px;color:#2c4a26}
+.portada{display:grid;justify-items:center;gap:12px;padding:8px 20px 40px;text-align:center}
+.dibujo{display:block;width:min(620px,92vw);height:auto;aspect-ratio:960/620}
+.titulo{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:8px 0 0}
+.frase{margin:0;max-width:36em}
+.boton{display:inline-block;min-height:48px;padding:12px 22px;border-radius:10px;background:#2c4a26;color:#fff;text-decoration:none}
+a:focus-visible{outline:3px solid #a2441a;outline-offset:3px}
+/* Sin JavaScript o con movimiento reducido nada de esto se aplica: la página se ve entera. */
+@media (prefers-reduced-motion:no-preference){
+@keyframes ap-crece{from{clip-path:inset(85% 0 0 0);scale:.94}to{clip-path:inset(0 0 0 0);scale:1}}
+@keyframes ap-titular{from{opacity:0;translate:0 24px}to{opacity:1;translate:none}}
+@keyframes ap-entra{from{opacity:0;translate:0 16px}to{opacity:1;translate:none}}
+.js:not(.intro) .dibujo,.js:not(.intro) .titulo,.js:not(.intro) .frase,.js:not(.intro) .boton,.js:not(.intro) .isla{opacity:0}
+.js.intro .dibujo{animation:ap-crece 1.8s cubic-bezier(.25,.6,.3,1) backwards}
+.js.intro .titulo{animation:ap-titular .9s ease-out 1.6s backwards}
+.js.intro .frase{animation:ap-entra .8s ease-out 2.2s backwards}
+.js.intro .boton{animation:ap-entra .7s ease-out 2.7s backwards}
+.js.intro .isla{animation:ap-entra .6s ease-out 3s backwards}
+}
+</style>
+</head>
+<body>
+<header class="isla"><strong>Huerta Tres Semillas</strong><a href="#pedir">Cómo pedir</a></header>
+<main class="portada" id="pedir">
+<img class="dibujo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='960' height='620' viewBox='0 0 960 620'%3E%3Crect width='960' height='620' rx='28' fill='%23dfe8d6'/%3E%3Ccircle cx='720' cy='160' r='70' fill='%23e8a84b'/%3E%3Cpath d='M0 430 C240 360 520 470 960 390 V620 H0 Z' fill='%237d9a58'/%3E%3Cpath d='M0 500 C300 440 620 560 960 480 V620 H0 Z' fill='%2355763c'/%3E%3Cpath d='M360 500 C350 380 380 290 370 190' stroke='%232c4a26' stroke-width='14' fill='none' stroke-linecap='round'/%3E%3Cpath d='M370 300 C300 290 250 240 250 190 C320 190 370 230 370 300 Z' fill='%233f6b32'/%3E%3Cpath d='M372 250 C440 250 500 200 505 140 C430 140 375 180 372 250 Z' fill='%234f8540'/%3E%3Cpath d='M364 390 C300 395 255 360 245 320 C310 310 360 340 364 390 Z' fill='%234f8540'/%3E%3Cellipse cx='351' cy='539' rx='15' ry='5' fill='%238fb05f'/%3E%3Cellipse cx='116' cy='566' rx='18' ry='5' fill='%236f9148'/%3E%3Cellipse cx='108' cy='575' rx='15' ry='5' fill='%236f9148'/%3E%3Cellipse cx='584' cy='574' rx='9' ry='9' fill='%238fb05f'/%3E%3Cellipse cx='665' cy='600' rx='18' ry='5' fill='%233f6b32'/%3E%3Cellipse cx='246' cy='525' rx='17' ry='6' fill='%23a5bf6e'/%3E%3Cellipse cx='167' cy='589' rx='10' ry='9' fill='%23a5bf6e'/%3E%3Cellipse cx='125' cy='594' rx='18' ry='6' fill='%23a5bf6e'/%3E%3Cellipse cx='580' cy='528' rx='18' ry='5' fill='%236f9148'/%3E%3Cellipse cx='716' cy='588' rx='15' ry='7' fill='%233f6b32'/%3E%3Cellipse cx='390' cy='558' rx='12' ry='6' fill='%236f9148'/%3E%3Cellipse cx='608' cy='558' rx='17' ry='8' fill='%23a5bf6e'/%3E%3Cellipse cx='314' cy='597' rx='10' ry='5' fill='%233f6b32'/%3E%3Cellipse cx='795' cy='563' rx='11' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='704' cy='529' rx='17' ry='9' fill='%23a5bf6e'/%3E%3Cellipse cx='731' cy='564' rx='18' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='880' cy='531' rx='13' ry='8' fill='%238fb05f'/%3E%3Cellipse cx='768' cy='559' rx='18' ry='8' fill='%23a5bf6e'/%3E%3Cellipse cx='928' cy='564' rx='9' ry='8' fill='%23a5bf6e'/%3E%3Cellipse cx='645' cy='534' rx='16' ry='5' fill='%236f9148'/%3E%3Cellipse cx='152' cy='551' rx='15' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='190' cy='577' rx='15' ry='9' fill='%23a5bf6e'/%3E%3Cellipse cx='858' cy='575' rx='17' ry='7' fill='%233f6b32'/%3E%3Cellipse cx='719' cy='568' rx='12' ry='6' fill='%238fb05f'/%3E%3Cellipse cx='174' cy='549' rx='12' ry='5' fill='%233f6b32'/%3E%3Cellipse cx='289' cy='556' rx='9' ry='6' fill='%233f6b32'/%3E%3Cellipse cx='398' cy='598' rx='18' ry='7' fill='%236f9148'/%3E%3Cellipse cx='652' cy='526' rx='16' ry='9' fill='%233f6b32'/%3E%3Cellipse cx='428' cy='570' rx='10' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='215' cy='528' rx='12' ry='8' fill='%236f9148'/%3E%3Cellipse cx='368' cy='596' rx='9' ry='5' fill='%238fb05f'/%3E%3Cellipse cx='569' cy='532' rx='14' ry='9' fill='%238fb05f'/%3E%3Cellipse cx='915' cy='546' rx='18' ry='8' fill='%236f9148'/%3E%3Cellipse cx='375' cy='597' rx='14' ry='8' fill='%238fb05f'/%3E%3Cellipse cx='889' cy='582' rx='16' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='107' cy='538' rx='10' ry='7' fill='%23a5bf6e'/%3E%3Cellipse cx='868' cy='540' rx='17' ry='5' fill='%236f9148'/%3E%3Cellipse cx='390' cy='538' rx='17' ry='5' fill='%23a5bf6e'/%3E%3Cellipse cx='732' cy='553' rx='17' ry='7' fill='%236f9148'/%3E%3Cellipse cx='810' cy='548' rx='17' ry='9' fill='%23a5bf6e'/%3E%3Cellipse cx='647' cy='544' rx='12' ry='8' fill='%236f9148'/%3E%3Cellipse cx='550' cy='583' rx='14' ry='5' fill='%238fb05f'/%3E%3Cellipse cx='503' cy='553' rx='12' ry='9' fill='%23a5bf6e'/%3E%3Cellipse cx='847' cy='564' rx='14' ry='5' fill='%236f9148'/%3E%3Cellipse cx='252' cy='580' rx='12' ry='7' fill='%236f9148'/%3E%3Cellipse cx='659' cy='598' rx='9' ry='8' fill='%23a5bf6e'/%3E%3Cellipse cx='874' cy='535' rx='15' ry='6' fill='%233f6b32'/%3E%3Cellipse cx='464' cy='562' rx='10' ry='8' fill='%233f6b32'/%3E%3Cellipse cx='781' cy='530' rx='11' ry='6' fill='%236f9148'/%3E%3Cellipse cx='174' cy='595' rx='16' ry='6' fill='%233f6b32'/%3E%3Cellipse cx='179' cy='590' rx='17' ry='6' fill='%238fb05f'/%3E%3Cellipse cx='838' cy='533' rx='17' ry='6' fill='%233f6b32'/%3E%3Cellipse cx='865' cy='547' rx='9' ry='7' fill='%236f9148'/%3E%3Cellipse cx='533' cy='550' rx='18' ry='7' fill='%23a5bf6e'/%3E%3Cellipse cx='449' cy='536' rx='9' ry='7' fill='%233f6b32'/%3E%3Cellipse cx='450' cy='584' rx='11' ry='9' fill='%236f9148'/%3E%3Cellipse cx='542' cy='522' rx='16' ry='6' fill='%238fb05f'/%3E%3Cellipse cx='196' cy='538' rx='16' ry='9' fill='%238fb05f'/%3E%3Cellipse cx='353' cy='586' rx='17' ry='9' fill='%233f6b32'/%3E%3Cellipse cx='924' cy='591' rx='9' ry='6' fill='%236f9148'/%3E%3C/svg%3E" alt="Dibujo de una planta que crece en una terraza" width="960" height="620">
+<h1 class="titulo">Verdura cosechada el mismo día</h1>
+<p class="frase">Una huerta inventada para las pruebas. Se pide antes de las seis de la tarde y se recoge al día siguiente.</p>
+<a class="boton" href="#pedir">Armar mi canasta</a>
+</main>
+</body>
+</html>

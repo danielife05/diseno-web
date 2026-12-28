@@ -1,0 +1,47 @@
+{
+  "nota": "Paletas propias de esta skill. Cada color tiene un papel. Orden: fondo, panel, texto, apoyo, acento, sobre (texto encima del acento).",
+  "grupos": [
+    { "id": "calma", "titulo": "Calma", "transmite": "Aire, silencio, cuidado", "para": "Bienestar, salud, hospedaje, terapia", "paletas": [
+      { "nombre": "Niebla de río", "palabras": "blanco verdoso, tinta de pino, verde agua profundo", "c": ["#F3F7F4", "#E2ECE6", "#1C2E28", "#51665D", "#1F7564", "#FFFFFF"] },
+      { "nombre": "Lino y salvia", "palabras": "lino claro, café casi negro, verde salvia oscuro", "c": ["#F6F3EA", "#E9E4D3", "#2A2A20", "#626150", "#566B3C", "#FFFFFF"] },
+      { "nombre": "Agua quieta", "palabras": "celeste muy pálido, azul noche, azul laguna", "c": ["#EFF6F9", "#D9E8EE", "#132A36", "#4A6472", "#166C88", "#FFFFFF"] },
+      { "nombre": "Lavanda seca", "palabras": "gris lila, ciruela oscura, lavanda tostada", "c": ["#F5F3F7", "#E6E1EB", "#2B2433", "#665C70", "#71558F", "#FFFFFF"] },
+      { "nombre": "Helecho al sol", "palabras": "verde helecho medio, casi negro de bosque, verde botella", "c": ["#A9C4A0", "#BBD2B3", "#11241A", "#2C4433", "#1A4D3C", "#FFFFFF"] }
+    ] },
+    { "id": "confianza", "titulo": "Confianza", "transmite": "Orden, seriedad, claridad", "para": "Servicios, legal, finanzas, transporte", "paletas": [
+      { "nombre": "Carta sellada", "palabras": "papel blanco, azul tinta, rojo lacre", "c": ["#FAFAF7", "#EBECE8", "#17233B", "#525D73", "#A32A2A", "#FFFFFF"] },
+      { "nombre": "Muelle temprano", "palabras": "gris de mañana, azul petróleo, naranja boya", "c": ["#F1F4F5", "#DCE3E6", "#122B35", "#4C626B", "#B84A12", "#FFFFFF"] },
+      { "nombre": "Pizarra y tiza", "palabras": "blanco tiza, pizarra, verde cuaderno", "c": ["#F7F8F6", "#E3E7E4", "#22302E", "#566462", "#0F6B4F", "#FFFFFF"] },
+      { "nombre": "Azul de oficio", "palabras": "blanco frío, negro azulado, azul de trabajo", "c": ["#F6F8FC", "#E1E7F2", "#141C2E", "#505B73", "#2450B8", "#FFFFFF"] },
+      { "nombre": "Vagón verde", "palabras": "verde de tren antiguo, blanco menta, durazno claro", "c": ["#0C534B", "#0A453F", "#F5FBF7", "#C3E0D7", "#FFC98F", "#0A3A34"] }
+    ] },
+    { "id": "calidez", "titulo": "Calidez", "transmite": "Cercanía, comida, hogar", "para": "Restaurantes, talleres, barrio, familia", "paletas": [
+      { "nombre": "Pan de la mañana", "palabras": "crema, corteza oscura, horno", "c": ["#FBF4E6", "#F1E3C8", "#33200F", "#74593D", "#A8480F", "#FFFFFF"] },
+      { "nombre": "Barro cocido", "palabras": "arcilla clara, tierra húmeda, teja", "c": ["#F8EFE9", "#EBD8CC", "#321C14", "#75564A", "#9E3F26", "#FFFFFF"] },
+      { "nombre": "Huerto en marzo", "palabras": "crema limón, verde bosque, tomate", "c": ["#FAF7E4", "#ECE8C6", "#20301C", "#5A664A", "#BA3220", "#FFFFFF"] },
+      { "nombre": "Guayaba", "palabras": "rosa pálido, vino oscuro, guayaba madura", "c": ["#FDF1EF", "#F7DCD8", "#3A1420", "#7F525B", "#BF2F4C", "#FFFFFF"] },
+      { "nombre": "Mostaza de casa", "palabras": "mostaza entera, café oscuro, rojo ladrillo", "c": ["#E8B44F", "#F1C66F", "#2A1705", "#54360F", "#7A1C12", "#FFF6E3"] }
+    ] },
+    { "id": "energia", "titulo": "Energía", "transmite": "Movimiento, juego, ganas", "para": "Deporte, eventos, juventud, producto", "paletas": [
+      { "nombre": "Feria de noche", "palabras": "azul noche, blanco tibio, amarillo foco", "c": ["#16163A", "#24245A", "#FFF9EC", "#BDBADB", "#FFC928", "#16163A"] },
+      { "nombre": "Cancha recién pintada", "palabras": "blanco, negro verdoso, verde cancha", "c": ["#F7FBF5", "#DFF0DA", "#0E2413", "#4A6350", "#0B7A34", "#FFFFFF"] },
+      { "nombre": "Jugo de mora", "palabras": "blanco rosado, mora casi negra, magenta", "c": ["#FEF5FA", "#F9DEEC", "#2E0B26", "#74506A", "#B4177A", "#FFFFFF"] },
+      { "nombre": "Mandarina eléctrica", "palabras": "mandarina entera, tinta negra", "c": ["#FF9A3D", "#FFB266", "#1E1206", "#4D2F10", "#1E1206", "#FFE9D2"] },
+      { "nombre": "Lima y uva", "palabras": "lima viva, verde casi negro, morado uva", "c": ["#C5E34D", "#D6EE78", "#1A2208", "#3F4E14", "#4F1F86", "#FFFFFF"] }
+    ] },
+    { "id": "elegancia", "titulo": "Elegancia", "transmite": "Oficio fino, pausa, detalle", "para": "Joyería, moda, arquitectura, vino", "paletas": [
+      { "nombre": "Terciopelo verde", "palabras": "verde muy oscuro, marfil, latón", "c": ["#0F2420", "#1A3630", "#F4EEDD", "#B3BDAE", "#CFA651", "#0F2420"] },
+      { "nombre": "Mármol y vino", "palabras": "mármol, negro cálido, vino tinto", "c": ["#F7F5F3", "#E7E2DE", "#211A1B", "#655A5B", "#721C35", "#FFFFFF"] },
+      { "nombre": "Tinta y nácar", "palabras": "nácar, tinta, sin color de más", "c": ["#F4F3F0", "#E4E2DC", "#1B1B1D", "#5C5B5E", "#1B1B1D", "#F4F3F0"] },
+      { "nombre": "Cacao amargo", "palabras": "cacao, crema de leche, cobre claro", "c": ["#241612", "#38241D", "#F6EADF", "#C4AC9D", "#E08F5F", "#241612"] },
+      { "nombre": "Vino de guarda", "palabras": "vino tinto entero, crema rosada, durazno pálido", "c": ["#5E1527", "#4B0F1E", "#FCF0E8", "#E6C3C3", "#F4BFA2", "#4B0F1E"] }
+    ] },
+    { "id": "tecnica", "titulo": "Técnica", "transmite": "Precisión, datos, herramienta", "para": "Software, ciencia, ingeniería, talleres técnicos", "paletas": [
+      { "nombre": "Plano de obra", "palabras": "azul plano, blanco de línea, amarillo de marca", "c": ["#123A6B", "#1C4C86", "#F3F8FF", "#B9CDE6", "#FFD65A", "#123A6B"] },
+      { "nombre": "Banco de pruebas", "palabras": "gris taller, negro, naranja de seguridad", "c": ["#ECEEEE", "#D8DCDC", "#181C1D", "#4F585A", "#AD4300", "#FFFFFF"] },
+      { "nombre": "Señal nocturna", "palabras": "negro azulado, gris claro, verde señal", "c": ["#0D1418", "#18242A", "#E9F0F1", "#9DB0B5", "#3FD69A", "#0D1418"] },
+      { "nombre": "Cuaderno de campo", "palabras": "papel cuadriculado, grafito, azul de bolígrafo", "c": ["#FBFAF3", "#ECEADB", "#26282B", "#5D6065", "#3346A8", "#FFFFFF"] },
+      { "nombre": "Tinta cian", "palabras": "cian de imprenta suave, azul petróleo casi negro, óxido", "c": ["#8CC6D4", "#A6D5E0", "#08222B", "#1F4450", "#7E1D0C", "#FFFFFF"] }
+    ] }
+  ]
+}

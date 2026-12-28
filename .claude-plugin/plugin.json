@@ -1,0 +1,8 @@
+{
+  "name": "diseno-web",
+  "version": "0.9.0",
+  "description": "Diseña y construye páginas web con identidad propia: entiende el pedido, propone tres alternativas en palabras simples y no construye hasta acordar. Beta.",
+  "author": { "name": "danielife05" },
+  "license": "MIT",
+  "keywords": ["web", "design", "landing", "ui", "3d", "accessibility"]
+}

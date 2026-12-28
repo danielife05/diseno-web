@@ -1,0 +1,11 @@
+{
+  "_nota": "Fuente única de lo que comparten la web (three.js) y Blender. La web lee este archivo; generar.py lo usa para el póster. Ángulos en radianes, fov vertical en grados.",
+  "fov": 30,
+  "distancia": 13.2,
+  "inclinacion": { "x": 0.5, "y": -0.72 },
+  "orden_rotacion": "XYZ de three.js (object.rotation.set(x, y, 0)); en Blender equivale a ZYX y generar.py ya lo aplica",
+  "luz": {
+    "ambiente": 0.6,
+    "direccional": { "intensidad": 2.4, "posicion": [4, 6, 5] }
+  }
+}

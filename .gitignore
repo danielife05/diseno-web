@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# salidas de prueba del pipeline de Blender
+**/blender/salida/
+*.blend1
+
+# resultados de las pruebas (se quedan en el equipo)
+evals/results/

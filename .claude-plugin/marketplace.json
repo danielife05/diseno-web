@@ -1,0 +1,12 @@
+{
+  "name": "diseno-web",
+  "owner": { "name": "danielife05" },
+  "description": "Catálogo de la skill diseno-web (beta).",
+  "plugins": [
+    {
+      "name": "diseno-web",
+      "source": "./",
+      "description": "Diseña y construye páginas web con identidad propia, sin el molde repetido. Beta."
+    }
+  ]
+}

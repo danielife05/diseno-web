@@ -1,0 +1,18 @@
+{
+  "titulo": "Café La Esquina (ejemplo): colores y letras",
+  "titular": "Café tostado cada martes",
+  "cuerpo": "Grano de dos fincas pequeñas, pan del día y mesas junto a la ventana.",
+  "boton": "Ver la carta",
+  "muestra": { "fondo": "#FBF4E6", "texto": "#33200F", "apoyo": "#74593D", "boton": "#A8480F", "textoBoton": "#FFFFFF" },
+  "colores": [
+    { "color": "#FBF4E6", "nombre": "Crema", "uso": "Fondo de la página" },
+    { "color": "#33200F", "nombre": "Corteza oscura", "uso": "Todo lo que se lee" },
+    { "color": "#74593D", "nombre": "Café con leche", "uso": "Textos de apoyo" },
+    { "color": "#A8480F", "nombre": "Naranja de horno", "uso": "Solo el botón de la carta" }
+  ],
+  "letras": [
+    { "familia": "Fraunces", "id": "fraunces", "origen": "google", "peso": 600, "sensacion": "Cálida y con oficio, como un cartel pintado a mano en la puerta." },
+    { "familia": "Young Serif", "id": "young-serif", "origen": "google", "peso": 400, "sensacion": "Redonda y algo retro: un café de barrio de toda la vida." },
+    { "familia": "Bricolage Grotesque", "id": "bricolage-grotesque", "origen": "google", "peso": 700, "sensacion": "Más actual y con carácter, para un café de gente joven." }
+  ]
+}

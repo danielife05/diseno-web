@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Póster de prueba</title><canvas width="300" height="300"></canvas>
+<script>
+const c = document.querySelector('canvas'), g = c.getContext('webgl', { alpha: true });
+const dibujar = () => { g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.enable(g.SCISSOR_TEST); g.scissor(75, 75, 150, 150); g.clearColor(.8, .2, .1, 1); g.clear(g.COLOR_BUFFER_BIT); g.disable(g.SCISSOR_TEST); };
+if (new URLSearchParams(location.search).has('poster')) window.__POSTER__ = location.hash === '#vacio'
+  ? () => { g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); return c.toDataURL('image/webp', .9); }
+  : () => { dibujar(); return c.toDataURL('image/webp', .9); };
+</script></html>

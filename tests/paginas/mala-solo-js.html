@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Molino Ficticio — pan de masa madre</title>
+<meta name="description" content="Página inventada para probar los guiones.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23245'/%3E%3C/svg%3E">
+<meta property="og:title" content="Molino Ficticio">
+<meta property="og:description" content="Pan inventado.">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23245'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+*{box-sizing:border-box} body{margin:0;font:18px/1.5 sans-serif;background:#fff;color:#1a1a1a}
+section{min-height:100vh;padding:32px 20px} h1{font-size:40px;margin:0 0 16px} h2{font-size:28px}
+a{color:#0b3d91} .boton{display:inline-block;min-height:48px;padding:12px 20px;border:0;border-radius:8px;background:#0b3d91;color:#fff;font:inherit}
+.boton:focus-visible,a:focus-visible{outline:3px solid #c2410c;outline-offset:2px}
+.js .r{opacity:0;translate:0 30px;transition:opacity .6s,translate .6s} .js .r.vista{opacity:1;translate:none}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.js .r{translate:none;transition:opacity .15s}}
+</style>
+</head>
+<body>
+<main>
+<section><h1>Pan de masa madre, horneado cada mañana</h1>
+<p>Molino Ficticio amasa de noche. Lee <a href="#horno">cómo trabaja el horno</a> antes de pedir.</p>
+<a class="boton" href="#pedir">Pedir pan</a> <button class="boton" type="button">Ver horarios</button>
+<span class="solo-lector">Texto solo para lector de pantalla</span>
+<details><summary class="boton">Alérgenos</summary><p>Trigo y centeno.</p></details></section>
+<section id="horno"><h2 class="r">El horno de piedra</h2><p class="r">La piedra guarda el calor durante toda la hornada y la corteza queda firme.</p></section>
+<section id="pedir"><h2 class="r">Cómo pedir</h2><p class="r">Encarga antes de las seis de la tarde y recoge al día siguiente.</p></section>
+<section id="js"></section></main>
+<script>const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vista');o.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.r').forEach(e=>o.observe(e));document.getElementById('js').innerHTML='<h2>Nuestros panes</h2><p>'+'Hogaza de centeno, barra rústica, pan de molde integral y bollo de semillas, todos hechos con la misma masa madre del obrador. '.repeat(3)+'</p>';</script>
+</body>
+</html>
